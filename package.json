@@ -1,0 +1,16 @@
+{
+  "name": "yolocard-docs",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs"
+  },
+  "dependencies": {
+    "yolocard-sdk": "file:../yolocard-sdk"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
