@@ -20,20 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/checkout@v4
-        with:
-          repository: duniaka/yolocard-sdk
-          path: ../yolocard-sdk
-
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-
-      - name: Build yolocard-sdk
-        working-directory: ../yolocard-sdk
-        run: |
-          npm ci
-          npm run build
 
       - name: Build docs
         run: |
